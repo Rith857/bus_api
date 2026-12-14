@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/busbooking
+    username: bus
+    password: bus
+  data:
+      redis:
+        host: localhost
+        port: 6379
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+app:
+  booking-pending-minutes: 10
+  payment:
+    sandbox: true
